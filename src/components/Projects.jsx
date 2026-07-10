@@ -20,6 +20,9 @@ const projects = [
     description:
       "Designed and developed a modern responsive portfolio using React, Tailwind CSS and Framer Motion with smooth animations and responsive layouts.",
     tech: "React • Tailwind CSS • Framer Motion",
+    github: "https://github.com/artimaur/portfolio-react",
+
+    demo: "https://portfolio-react-six-black-39.vercel.app/",
   },
 ];
 
@@ -62,6 +65,31 @@ function Projects() {
                 {project.tech}
               </p>
 
+              <div className="flex gap-4 mt-6">
+
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border border-cyan-500 px-5 py-2 rounded-lg hover:bg-cyan-500 transition"
+                  >
+                    GitHub
+                  </a>
+                )}
+
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-cyan-500 px-5 py-2 rounded-lg hover:bg-cyan-600 transition"
+                  >
+                    Live Demo
+                  </a>
+                )}
+
+              </div>
             </motion.div>
 
           ))}
